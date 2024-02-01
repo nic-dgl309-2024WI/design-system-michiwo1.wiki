@@ -41,7 +41,85 @@
 ## Sitemap
 - The sitemap does not match the content outline
 
-
 ## Revisions
+### General
+#### writing
+- Deletion of dummy sentences containing Lorem ipsum
+#### formatting
+- Changed to specified format
+
+
+```
+Before
+
+- Header: 
+  - Logo and Navigation Links (Home, Product List, FAQ and Gift Certificates, Testimonials, Annette's Favourites, Contact, Photo Gallery)
+  - Facebook and Instagram Icons
+  - Seasonal Closure Notice
+- Footer:
+  - Contact Information (Email: info@outbacknursery.ca, Address: 6016 Headquarters Road, Courtenay BC V9J 1M7)
+  - About Us
+  - Copyright Information
+
+### Page Outline
+Home Page:
+* Welcome Message
+* Seasonal Closure Information
+* Featured Plants Section
+* Gift Certificate Promotion
+* Social Media Feed
+* Call to Actions (Explore, Gift, Connect, Learn)
+```
+↓
+```
+After
+
+1. Header: 
+  - Logo and Navigation Links (Home, Product List, FAQ and Gift Certificates, Testimonials, Annette's Favourites, Contact, Photo Gallery)
+  - Facebook and Instagram Icons
+  - Seasonal Closure Notice
+2. Footer:
+  - Contact Information (Email: info@outbacknursery.ca, Address: 6016 Headquarters Road, Courtenay BC V9J 1M7)
+  - About Us
+  - Copyright Information
+
+
+### Home Page
+1. Welcome Message
+2. Seasonal Closure Information
+3. Featured Plants Section
+4. Gift Certificate Promotion
+5. Social Media Feed
+6. Call to Actions (Explore, Gift, Connect, Learn)
+
+```
+### Business Goals
+- Modified to business goals related to Outback Nursery
+
+```
+Before
+
+## Business goals
+* Provide a seamless online experience for customers.
+* Increase sales of gift certificates during the winter closure.
+* Promote engagement on social media platforms.
+* Educate customers about the variety of products available.
+* Enhance communication with customers through an FAQ section.
+
+```
+
+↓
+
+```
+After
+
+## Business goals
+* Create a section of gardening tips and advice, drawing on staff knowledge
+* Start a more in-depth blog on gardening, plant care, and nursery news
+* Offer gardening workshops and webinars online to engage with the community and attract new customers
+* Organise events and projects with local organizations to promote gardening and environmental protection
+```
+
+
 
 ## Reflection
