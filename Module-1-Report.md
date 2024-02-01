@@ -282,3 +282,18 @@ After
 
 
 ## Reflection
+### What did you learn? 
+I learned how difficult it is to build a strategic website. I had experience in building web services, but not in building websites, so I was surprised at the amount of things I had to think about. I can also anticipate that a real company website is very difficult because they have to think not only about strategic content but also about design, SEO, advertising, analysis, etc.
+### What would you do differently?
+In my case, I am not a professional website creator, so I would use a platform that makes it easy to create websites. If I use such a service, I will be able to focus on my core business and not spend time on creating websites, as I will have less to think about. Also, if you use a recent service, you can analyze user tracking and other data, which makes it easier to improve your website. By using such services, I don't think that what I have learned this time will be wasted. I think you need to understand good strategic content in order to customize it.
+
+### Was anything unclear in the instructions?
+1A-2 The sample wiki for Content Strategy had a lot of dummy data, and it would have been easier to understand if there had been a little more explanation of what kind of content would be good.
+### Did anything really ‘click’ for you in this part of your project? 
+I found the feedback very important.
+My level of English is not that high and it is difficult for me to fully understand the information I get from the verbal and slides.
+So when I got feedback on what was good and what was bad, it was very easy for me to understand.
+So I want to do my best because feedback is a learning experience every time.
+
+### How are you feeling about your project overall? Any concerns?
+
