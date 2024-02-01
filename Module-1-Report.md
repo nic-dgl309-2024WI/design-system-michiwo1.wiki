@@ -294,6 +294,5 @@ I found the feedback very important.
 My level of English is not that high and it is difficult for me to fully understand the information I get from the verbal and slides.
 So when I got feedback on what was good and what was bad, it was very easy for me to understand.
 So I want to do my best because feedback is a learning experience every time.
-
 ### How are you feeling about your project overall? Any concerns?
-
+The project as a whole was a good one with a lot to learn. But, I struggled a little because my understanding through English was low.
