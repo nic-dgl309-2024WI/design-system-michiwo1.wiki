@@ -1,10 +1,9 @@
 # Outback Nursery Site Redesign
 ## Business goals
-* Provide a seamless online experience for customers.
-* Increase sales of gift certificates during the winter closure.
-* Promote engagement on social media platforms.
-* Educate customers about the variety of products available.
-* Enhance communication with customers through an FAQ section.
+* Create a section of gardening tips and advice, drawing on staff knowledge
+* Start a more in-depth blog on gardening, plant care, and nursery news
+* Offer gardening workshops and webinars online to engage with the community and attract new customers
+* Organise events and projects with local organizations to promote gardening and environmental protection
 
 ## User personas
 ### Nature Enthusiast
