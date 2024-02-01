@@ -28,17 +28,17 @@
 - There should not be dummy texts like Lorem Ipsum in the wiki
 ### formatting
 - Content outline items were not in the specified format
-## Business Goals
+### Business Goals
 - Business goals should have been focused on Outback Nursery
-## User Personas
+### User Personas
 - Follow the instructions discussed in class and avoid including non-critical information
-## Need Statements
+### Need Statements
 - Need Statements did not use the specified format.
-## pages
+### pages
 - Only the Home page is mentioned
-## Content - universal content
+### Content - universal content
 - The content of the navbar should be ranked and lined up in order of importance from left to right.
-## Sitemap
+### Sitemap
 - The sitemap does not match the content outline
 
 ## Revisions
@@ -113,7 +113,7 @@ Before
 ```
 After
 
-## Business goals
+### Business goals
 * Create a section of gardening tips and advice, drawing on staff knowledge
 * Start a more in-depth blog on gardening, plant care, and nursery news
 * Offer gardening workshops and webinars online to engage with the community and attract new customers
