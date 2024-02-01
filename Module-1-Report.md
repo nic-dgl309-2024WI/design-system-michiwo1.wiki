@@ -182,9 +182,7 @@ After
 
 ## Need statements
 * Customers need a way to easily find contact information on the website so that they can smoothly purchase gift certificates or make inquiries even during the off-season.
-
 * Customers need a way to browse the product list online so that they can know which plants and products are available before visiting, facilitating better planning.
-
 * Gardening beginners need a way to access resources that provide basic knowledge, plant selection advice, and garden design ideas so that they can start gardening with confidence and create beautiful gardens.
 
 ```
