@@ -119,7 +119,49 @@ After
 * Offer gardening workshops and webinars online to engage with the community and attract new customers
 * Organise events and projects with local organizations to promote gardening and environmental protection
 ```
+### User Personas
+- It did not include non-important information and changed to users who are more relevant to the site
 
+```
+Before
+
+### Nature Enthusiast
+* Name: Alex Green
+* Age: 32
+* Occupation: Environmental Consultant
+* Interests: Gardening, Sustainable Living
+
+### Gift Shopper
+* Name: Emily Thompson
+* Age: 45
+* Occupation: Marketing Manager
+* Interests: Gift Shopping, Home Decor
+
+### Social Media Enthusiast
+* Name: Chris Instagrammer
+* Age: 28
+* Occupation: Social Media Influencer
+* Interests: Garden Aesthetics, Photography
+```
+↓
+```
+After
+
+### Beginner Gardeners
+People interested in making their home garden and sustainable living want to create beautiful gardens. 
+They are interested in fruit trees and ornamental trees that can handle cold weather. 
+They need basic gardening knowledge, advice on choosing plants, and ideas for garden design.
+
+### Enthusiastic Hobby Gardeners
+People passionate about high-quality plants, Japanese gardens, and organic gardening want to enhance their gardens to resemble Japanese gardens. 
+They are particularly interested in Japanese maples and decorative shrubs. 
+They need detailed information about specific plant types, quality gardening supplies, and ways to care for and maintain plants.
+
+### Community Garden Volunteers
+People who are passionate about strengthening community bonds and environmental conservation want to find durable and eco-friendly plants for community gardens. 
+They need to buy plants in bulk, participate in gardening workshops, and join community projects.
+
+```
 
 
 ## Reflection
