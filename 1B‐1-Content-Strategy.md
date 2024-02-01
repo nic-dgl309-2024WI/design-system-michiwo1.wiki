@@ -30,9 +30,6 @@
 * Emily is looking for a convenient way to purchase gift certificates during the nursery's winter closure.
 * Chris wants regular updates and visually appealing content for sharing on social media.
 
-
-Lorem ipsum needs a way to lorem ipsum so that quis commodo urna pretium pretium.
-
 ## Call to actions
 * Explore Our Plant Collection - For Nature Enthusiasts
 * Gift the Greenery - Purchase Gift Certificates Now
