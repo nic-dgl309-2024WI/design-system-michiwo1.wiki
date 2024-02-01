@@ -163,7 +163,7 @@ They need to buy plants in bulk, participate in gardening workshops, and join co
 
 ```
 
-## Need Statements
+### Need Statements
 - Modified to correct format
 
 ```
@@ -187,5 +187,59 @@ After
 
 ```
 
+### pages
+- Each page other than the home page has also been added
+```
+Before
+### Home Page
+1. Welcome Message
+2. Seasonal Closure Information
+3. Featured Plants Section
+4. Gift Certificate Promotion
+5. Social Media Feed
+6. Call to Actions (Explore, Gift, Connect, Learn)
+
+```
+↓
+```
+After
+
+### Home Page
+1. Welcome Message
+2. Brief Introduction to Outback Nursery
+3. Featured Products or Plants
+4. Seasonal Highlights
+
+### Products Page
+1. Overview of Each Category
+2. Care Instructions
+3. Planting Tips
+
+### Garden Accessories Page
+1. Overview of Accessories
+
+### Garden Care Page
+1. Overview of Soil and Mulch Products
+2. Tips for Soil Management and Mulching
+
+### Gift Certificates Page
+1. How to Purchase
+2. Terms and Conditions
+
+### FAQ Page
+1. Common Questions about Plant Care
+2. Purchasing and Ordering Process
+
+### About Us Page
+1. History of Outback Nursery
+2. Our Mission and Values
+3. Image Gallery: Tree Farm and Greenhouses
+
+### Contact Us Page
+1. Email Form
+2. Location Map
+3. Social Media Links
+
+```
 
 ## Reflection
