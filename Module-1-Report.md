@@ -242,4 +242,43 @@ After
 
 ```
 
+### universal content
+- Corrected the order of links in the navigation
+- Fixed contents of Header and Footer
+
+```
+Before
+
+### Universal content
+1. Header: 
+  - Logo and Navigation Links (Home, Product List, FAQ and Gift Certificates, Testimonials, Annette's Favourites, Contact, Photo Gallery)
+  - Facebook and Instagram Icons
+  - Seasonal Closure Notice
+2. Footer:
+  - Contact Information (Email: info@outbacknursery.ca, Address: 6016 Headquarters Road, Courtenay BC V9J 1M7)
+  - About Us
+  - Copyright Information
+
+
+```
+
+↓
+
+```
+After
+
+### Universal content
+1. Header: 
+ - Logo: Outback Nursery & Garden Centre
+ - Navigation Bar (Home|Products|Garden Accessories|Garden Care|Gift Certificates|FAQ|About Us|Contact Us)
+ - Social Media Icons
+
+2. Footer:
+ - Opening Hours
+ - Contact Information
+ - Privacy Policy
+
+```
+
+
 ## Reflection
