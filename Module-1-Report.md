@@ -191,6 +191,7 @@ After
 - Each page other than the home page has also been added
 ```
 Before
+
 ### Home Page
 1. Welcome Message
 2. Seasonal Closure Information
