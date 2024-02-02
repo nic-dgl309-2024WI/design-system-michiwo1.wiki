@@ -280,6 +280,14 @@ After
 
 ```
 
+### Sitemap
+- Site map and content outline amended to match and CTAs amended to be clearer
+
+**Before**
+
+**After**
+![t](https://github.com/nic-dgl309-2024WI/design-system-michiwo1/assets/54099086/327e81aa-d796-46c6-8a42-925d63b334d3)
+
 
 ## Reflection
 ### What did you learn? 
