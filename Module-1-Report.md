@@ -17,16 +17,16 @@
 
 ### Sitemap
 - How to represent all the pages of a website and their hierarchical relationships.
-- how to plan and represent the structure and sections of each page of the website
+- How to plan and represent the structure and sections of each page of the website
 - Creating annotations that briefly explain the purpose and main function of each page or section
 - Skills in using digital tools to create sitemaps
 - How to upload images to the GitHub Wiki
 
 ## Feedback
 ### General
-#### writing
+#### Writing
 - There should not be dummy texts like Lorem Ipsum in the wiki
-### formatting
+### Formatting
 - Content outline items were not in the specified format
 ### Business Goals
 - Business goals should have been focused on Outback Nursery
@@ -34,7 +34,7 @@
 - Follow the instructions discussed in class and avoid including non-critical information
 ### Need Statements
 - Need Statements did not use the specified format.
-### pages
+### Pages
 - Only the Home page is mentioned
 ### Content - universal content
 - The content of the navbar should be ranked and lined up in order of importance from left to right.
@@ -43,10 +43,10 @@
 
 ## Revisions
 ### General
-#### writing
+#### Writing
 - Deletion of dummy sentences containing Lorem ipsum
-#### formatting
-- Changed to specified format
+#### Formatting
+- Changed to the specified format
 
 
 ```
@@ -187,7 +187,7 @@ After
 
 ```
 
-### pages
+### Pages
 - Each page other than the home page has also been added
 ```
 Before
@@ -242,7 +242,7 @@ After
 
 ```
 
-### universal content
+### Universal content
 - modified the order of links in the navigation
 - modified contents of Header and Footer
 
