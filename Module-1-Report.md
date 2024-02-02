@@ -243,8 +243,8 @@ After
 ```
 
 ### universal content
-- Corrected the order of links in the navigation
-- Fixed contents of Header and Footer
+- modified the order of links in the navigation
+- modified contents of Header and Footer
 
 ```
 Before
@@ -281,7 +281,7 @@ After
 ```
 
 ### Sitemap
-- Site map and content outline amended to match and CTAs amended to be clearer
+- Site map and content outline modified to match and CTAs modified to be clearer
 
 **Before**
 ![Untitled (2)](https://github.com/nic-dgl309-2024WI/design-system-michiwo1/assets/54099086/220b4713-95f8-4a6d-b441-4b219f551ae4)
