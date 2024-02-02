@@ -284,6 +284,9 @@ After
 - Site map and content outline amended to match and CTAs amended to be clearer
 
 **Before**
+![Untitled (2)](https://github.com/nic-dgl309-2024WI/design-system-michiwo1/assets/54099086/220b4713-95f8-4a6d-b441-4b219f551ae4)
+
+↓
 
 **After**
 ![t](https://github.com/nic-dgl309-2024WI/design-system-michiwo1/assets/54099086/327e81aa-d796-46c6-8a42-925d63b334d3)
