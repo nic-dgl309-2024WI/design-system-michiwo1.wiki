@@ -29,10 +29,10 @@ They need to buy plants in bulk, participate in gardening workshops, and join co
 * Gardening beginners need a way to access resources that provide basic knowledge, plant selection advice, and garden design ideas so that they can start gardening with confidence and create beautiful gardens.
 
 ## Call to actions
-* Explore Our Plant Collection - For Nature Enthusiasts
-* Gift the Greenery - Purchase Gift Certificates Now
-* Connect with Nature - Follow Us on Facebook and Instagram
-* Learn and Grow - Check Out Our Gardening Tips in the FAQ Section
+* Welcome Message - Start your green journey now
+* Brief Introduction to Outback Nursery - Learn from experts, enhance your garden
+* Featured Products or Plants - Find your perfect plant today
+* Seasonal Highlights - See what's best for your garden this season
 
 ## Content outline
 ### Universal content
