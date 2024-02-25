@@ -69,6 +69,19 @@
 - The Colour link is not active on this page.
 - There are not multiple class names for colours that have both a text and background use.
 - Correct colour combinations are not identified.
+- Text is not specified for which backgrounds it can be placed on.
+- Not all labels meet accessibility standards.
+
+### Typography page
+- The Typography link is not active on this page.
+- The headings typeface is not appropriate for the client.
+- The body text typeface is not accessible.
+- There is not an A-Z in both all caps and lowercase for each typeface.
+- There is not a class name for each typeface.
+- There is not a defined selection of fonts.
+- It is not evident what each font is used for.
+- The utility classes for each font are not displayed.
+- The fonts are not applied to the design system site.
 
 ## Revisions
 ## Reflection
