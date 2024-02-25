@@ -120,6 +120,9 @@ After
 <li><a href="colors.html" class="u-link--none-underline is-active-page">01 Colors</a></li>
 <li><a href="typography.html" class="u-link--none-underline">02 Typography</a></li>  
 ````
+### Template page - Mobile
+#### Hover states are not implemented.
+<img width="378" alt="Screenshot 2024-02-25 at 10 23 24" src="https://github.com/nic-dgl309-2024WI/design-system-michiwo1/assets/54099086/92600459-6f3d-4594-b6d8-6f645a7f08a5">
 
 
 ## Reflection
