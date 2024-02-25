@@ -85,7 +85,7 @@
 
 ## Revisions
 ### Template page
-- The top navbar is not laid out as required.  
+#### The top navbar is not laid out as required.  
 
 Before
 <img width="1440" alt="Screenshot 2024-02-25 at 10 00 10" src="https://github.com/nic-dgl309-2024WI/design-system-michiwo1/assets/54099086/c158cc49-a5fa-48df-b17c-c723f3bab2a9">
@@ -93,6 +93,20 @@ Before
 After
 <img width="1440" alt="Screenshot 2024-02-25 at 10 05 45" src="https://github.com/nic-dgl309-2024WI/design-system-michiwo1/assets/54099086/9310e3f2-5629-46de-90ad-af59404745e6">
 
+#### The identifier does not show that this is the active page.  
+
+Before  
+<img width="249" alt="Screenshot 2024-02-25 at 10 07 44" src="https://github.com/nic-dgl309-2024WI/design-system-michiwo1/assets/54099086/c50c9166-54f9-48ef-b672-80eb7f734686">  
+↓  
+After  
+<img width="213" alt="Screenshot 2024-02-25 at 10 13 03" src="https://github.com/nic-dgl309-2024WI/design-system-michiwo1/assets/54099086/6756da6d-579e-4d02-862b-565d7efcc2f7">
+
+#### The link does not have a hover state.
+Before  
+<img width="249" alt="Screenshot 2024-02-25 at 10 07 44" src="https://github.com/nic-dgl309-2024WI/design-system-michiwo1/assets/54099086/c50c9166-54f9-48ef-b672-80eb7f734686">  
+↓  
+After  
+<img width="220" alt="Screenshot 2024-02-25 at 10 15 23" src="https://github.com/nic-dgl309-2024WI/design-system-michiwo1/assets/54099086/acdebaf7-d2cd-4c3a-84a7-2d160f54d4bd">
 
 
 
