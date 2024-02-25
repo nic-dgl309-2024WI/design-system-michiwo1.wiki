@@ -20,19 +20,19 @@
 For your design system color assignment, here are the simplified tasks you completed:
 
 #### Choosing and Setting Up Colors
-- Picked main and extra colors** for text and backgrounds, plus some special accent colors.
-- Made sure colors are easy to see together**, using a tool called WebAim Contrast Checker.
-- Added color choices to `styles.css`** with names like `--clr-primary-100` for different shades.
+- Picked main and extra colors for text and backgrounds, plus some special accent colors.
+- Made sure colors are easy to see together, using a tool called WebAim Contrast Checker.
+- Added color choices to `styles.css` with names like `--clr-primary-100` for different shades.
 
 #### Making the Color Page
-- Created a `colours.html` page** from `index.html` and made sure it shows which page is active in the menu.
-- Put color samples** on `colours.html`, showing each color, its code, and how it's used, like for headings or text.
-- Organized colors** into groups like main colors and accent colors.
-- Showed which color combinations work well**, and checked their contrast with WebAim.
+- Created a `colours.html` page from `index.html` and made sure it shows which page is active in the menu.
+- Put color samples on `colours.html`, showing each color, its code, and how it's used, like for headings or text.
+- Organized colors into groups like main colors and accent colors.
+- Showed which color combinations work well, and checked their contrast with WebAim.
 
 #### Styling
-- Used a simple naming system** for styles in `design-system.css`, keeping everything easy to understand.
-- Kept the original style** for text, not changing the font.
+- Used a simple naming system for styles in `design-system.css`, keeping everything easy to understand.
+- Kept the original style for text, not changing the font.
 
 ### Typography and Accessibility
 ## Feedback
