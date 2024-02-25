@@ -35,6 +35,27 @@ For your design system color assignment, here are the simplified tasks you compl
 - Kept the original style for text, not changing the font.
 
 ### Typography and Accessibility
+#### Choosing Fonts
+- Selected fonts: one for titles and another for main text. They can be the same but look different in size or thickness.
+- Adjusted font details like how big, heavy, and spaced out letters are. You could also pick colors for the text.
+#### Updating the CSS File
+- Added chosen fonts to the styles.css file.
+- Made variables for font types, sizes, and weights.
+- Created special CSS classes based on these variables to use on your site.
+#### Using Fonts on the Site
+- Checked fonts on your website to ensure they look correct, especially on menus.
+- Applied new font classes to text on all pages for a consistent look.
+## Making a Page for Typography
+- Created a new page named typography.html and updated menu links to show it's the current page.
+- Planned out the page layout to show off the fonts, including:
+ - How each font looks in upper and lower case, plus numbers.
+ - Names of CSS classes for each font (like u-ff-serif for a serif font).
+ - Detailed uses for fonts, like which ones are for titles and which are for body text.
+#### Adding Typography Details
+- Filled typography.html with all needed font info.
+- Linked to Google Fonts in the page head or styles.css for any online fonts used.
+#### Styling the Typography Page
+- Used simple, clear class names for CSS without changing the page layout, focusing just on showing the fonts.
 ## Feedback
 ## Revisions
 ## Reflection
