@@ -130,6 +130,10 @@ Before
 After  
 <img width="237" alt="Screenshot 2024-02-25 at 10 40 09" src="https://github.com/nic-dgl309-2024WI/design-system-michiwo1/assets/54099086/bfc8e349-428d-4875-9f06-bfc9b2091b70">
 
+### Typography page
+#### The Typography link is not active on this page.
+<img width="219" alt="Screenshot 2024-02-25 at 10 51 47" src="https://github.com/nic-dgl309-2024WI/design-system-michiwo1/assets/54099086/a9651f83-0e33-49b2-a00a-e7b45dd68ff9">
+
 
 
 ## Reflection
