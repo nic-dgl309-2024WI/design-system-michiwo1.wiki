@@ -43,7 +43,7 @@
 #### Using Fonts on the Site
 - Checked fonts on your website to ensure they look correct, especially on menus.
 - Applied new font classes to text on all pages for a consistent look.
-## Making a Page for Typography
+#### Making a Page for Typography
 - Created a new page named typography.html and updated menu links to show it's the current page.
 - Planned out the page layout to show off the fonts, including:
  - How each font looks in upper and lower case, plus numbers.
