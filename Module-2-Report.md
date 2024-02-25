@@ -141,6 +141,15 @@ Before
 After  
 <img width="1311" alt="Screenshot 2024-02-25 at 11 53 12" src="https://github.com/nic-dgl309-2024WI/design-system-michiwo1/assets/54099086/deb3a7cb-b1e8-4ee0-bd33-016f946ccba0">
 
+#### The body text typeface is not accessible.
+#### There is not an A-Z in both all caps and lowercase for each typeface.
+Before 
+<img width="1349" alt="Screenshot 2024-02-25 at 11 49 08" src="https://github.com/nic-dgl309-2024WI/design-system-michiwo1/assets/54099086/81379f68-a7b5-4ef5-ac4a-1be346acaa99">
+↓  
+After 
+<img width="1306" alt="Screenshot 2024-02-25 at 12 08 04" src="https://github.com/nic-dgl309-2024WI/design-system-michiwo1/assets/54099086/c7bc605a-75ba-4f7f-9534-af4efdd04f44">
+
+
 
 
 ## Reflection
