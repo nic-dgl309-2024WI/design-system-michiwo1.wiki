@@ -134,6 +134,13 @@ After
 #### The Typography link is not active on this page.
 <img width="219" alt="Screenshot 2024-02-25 at 10 51 47" src="https://github.com/nic-dgl309-2024WI/design-system-michiwo1/assets/54099086/a9651f83-0e33-49b2-a00a-e7b45dd68ff9">
 
+#### The headings typeface is not appropriate for the client.
+Before  
+<img width="1349" alt="Screenshot 2024-02-25 at 11 49 08" src="https://github.com/nic-dgl309-2024WI/design-system-michiwo1/assets/54099086/9903aca0-dae4-4e51-91cb-8c9bf6d37c78">
+↓  
+After  
+<img width="1311" alt="Screenshot 2024-02-25 at 11 53 12" src="https://github.com/nic-dgl309-2024WI/design-system-michiwo1/assets/54099086/deb3a7cb-b1e8-4ee0-bd33-016f946ccba0">
+
 
 
 ## Reflection
