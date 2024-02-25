@@ -149,6 +149,13 @@ Before
 After 
 <img width="1306" alt="Screenshot 2024-02-25 at 12 08 04" src="https://github.com/nic-dgl309-2024WI/design-system-michiwo1/assets/54099086/c7bc605a-75ba-4f7f-9534-af4efdd04f44">
 
+#### There is not a class name for each typeface.
+#### The utility classes for each font are not displayed.
+Before 
+<img width="1349" alt="Screenshot 2024-02-25 at 11 49 08" src="https://github.com/nic-dgl309-2024WI/design-system-michiwo1/assets/54099086/540e4781-eae5-4077-9e4d-6072f781c97f">
+↓  
+After
+<img width="1314" alt="Screenshot 2024-02-25 at 12 18 30" src="https://github.com/nic-dgl309-2024WI/design-system-michiwo1/assets/54099086/0a85de11-d37e-4b75-b2ad-41dfac1c5331">
 
 
 
@@ -156,4 +163,3 @@ After
 I have experience in front-end development, but I hadn't thought much about Typography and Colour. This was a great learning opportunity for me. I usually think designers handle these areas, but now I see that front-end engineers should also know this to improve their work. Learning the BEM method for CSS was really helpful. I've used CSS frameworks like Tailwind, and I found some similarities. This made me realize the importance of organizing CSS to work more efficiently.
 
 Also, the instructions for the assignments were mostly in text, which led to some misunderstandings. Having references like websites or images might have prevented these misunderstandings.
-## 
