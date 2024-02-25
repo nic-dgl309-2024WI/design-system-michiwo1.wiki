@@ -56,11 +56,11 @@
 - Used simple, clear class names for CSS without changing the page layout, focusing just on showing the fonts.
 ## Feedback
 ### Template page
-- The top navbar is **not laid out** as required.
-- The identifier does **not show** that this is the active page.
-- The link **does not have** a hover state.
-- The hover state **does not meet** accessibility requirements.
-- The links **do not go** to the proper pages.
+- The top navbar is not laid out as required.
+- The identifier does not show that this is the active page.
+- The link does not have a hover state.
+- The hover state does not meet accessibility requirements.
+- The links do not go to the proper pages.
 
 ### Template page - Mobile
 - Hover states are not implemented.
@@ -84,6 +84,9 @@
 - The fonts are not applied to the design system site.
 
 ## Revisions
+### Template page
+The top navbar is not laid out** as required.
+
 ## Reflection
 I have experience in front-end development, but I hadn't thought much about Typography and Colour. This was a great learning opportunity for me. I usually think designers handle these areas, but now I see that front-end engineers should also know this to improve their work. Learning the BEM method for CSS was really helpful. I've used CSS frameworks like Tailwind, and I found some similarities. This made me realize the importance of organizing CSS to work more efficiently.
 
