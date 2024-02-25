@@ -68,9 +68,6 @@
 ### Colours page
 - The Colour link is not active on this page.
 - There are not multiple class names for colours that have both a text and background use.
-- Correct colour combinations are not identified.
-- Text is not specified for which backgrounds it can be placed on.
-- Not all labels meet accessibility standards.
 
 ### Typography page
 - The Typography link is not active on this page.
