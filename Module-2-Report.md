@@ -17,8 +17,6 @@
 - Used BEM naming for classes to keep the CSS code clear and easy to scale.
 - Styled the navbars to show which page is active and make links change on hover, making the site nicer to use.
 ### Colour and Accessibility
-For your design system color assignment, here are the simplified tasks you completed:
-
 #### Choosing and Setting Up Colors
 - Picked main and extra colors for text and backgrounds, plus some special accent colors.
 - Made sure colors are easy to see together, using a tool called WebAim Contrast Checker.
@@ -57,6 +55,13 @@ For your design system color assignment, here are the simplified tasks you compl
 #### Styling the Typography Page
 - Used simple, clear class names for CSS without changing the page layout, focusing just on showing the fonts.
 ## Feedback
+### Template page
+- The top navbar is **not laid out** as required.
+- The identifier does **not show** that this is the active page.
+- The link **does not have** a hover state.
+- The hover state **does not meet** accessibility requirements.
+- The links **do not go** to the proper pages.
+
 ## Revisions
 ## Reflection
 ## 
