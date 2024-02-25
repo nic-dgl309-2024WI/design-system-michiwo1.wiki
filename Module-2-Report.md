@@ -124,6 +124,16 @@ After
 #### Hover states are not implemented.
 <img width="378" alt="Screenshot 2024-02-25 at 10 23 24" src="https://github.com/nic-dgl309-2024WI/design-system-michiwo1/assets/54099086/92600459-6f3d-4594-b6d8-6f645a7f08a5">
 
+### Colours page
+#### The Colour link is not active on this page.
+Before  
+<img width="249" alt="Screenshot 2024-02-25 at 10 07 44" src="https://github.com/nic-dgl309-2024WI/design-system-michiwo1/assets/54099086/a14b08b9-f7d7-477d-9317-543f3185f731">
+
+↓  
+After  
+<img width="237" alt="Screenshot 2024-02-25 at 10 40 09" src="https://github.com/nic-dgl309-2024WI/design-system-michiwo1/assets/54099086/bfc8e349-428d-4875-9f06-bfc9b2091b70">
+
+
 
 ## Reflection
 I have experience in front-end development, but I hadn't thought much about Typography and Colour. This was a great learning opportunity for me. I usually think designers handle these areas, but now I see that front-end engineers should also know this to improve their work. Learning the BEM method for CSS was really helpful. I've used CSS frameworks like Tailwind, and I found some similarities. This made me realize the importance of organizing CSS to work more efficiently.
