@@ -157,6 +157,14 @@ Before
 After
 <img width="1314" alt="Screenshot 2024-02-25 at 12 18 30" src="https://github.com/nic-dgl309-2024WI/design-system-michiwo1/assets/54099086/0a85de11-d37e-4b75-b2ad-41dfac1c5331">
 
+#### There is not a defined selection of fonts. 
+#### It is not evident what each font is used for.
+Before 
+<img width="1349" alt="Screenshot 2024-02-25 at 11 49 08" src="https://github.com/nic-dgl309-2024WI/design-system-michiwo1/assets/54099086/540e4781-eae5-4077-9e4d-6072f781c97f">
+↓  
+After
+<img width="1304" alt="Screenshot 2024-02-25 at 12 24 51" src="https://github.com/nic-dgl309-2024WI/design-system-michiwo1/assets/54099086/40e5c380-4eb9-4f60-abf6-be6f72e6d4b9">
+
 
 
 ## Reflection
