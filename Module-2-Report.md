@@ -89,8 +89,9 @@
 
 Before
 <img width="1440" alt="Screenshot 2024-02-25 at 10 00 10" src="https://github.com/nic-dgl309-2024WI/design-system-michiwo1/assets/54099086/c158cc49-a5fa-48df-b17c-c723f3bab2a9">
-↓
+↓  
 After
+<img width="1440" alt="Screenshot 2024-02-25 at 10 05 45" src="https://github.com/nic-dgl309-2024WI/design-system-michiwo1/assets/54099086/9310e3f2-5629-46de-90ad-af59404745e6">
 
 
 
