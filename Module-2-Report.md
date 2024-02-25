@@ -85,4 +85,7 @@
 
 ## Revisions
 ## Reflection
+I have experience in front-end development, but I hadn't thought much about Typography and Colour. This was a great learning opportunity for me. I usually think designers handle these areas, but now I see that front-end engineers should also know this to improve their work. Learning the BEM method for CSS was really helpful. I've used CSS frameworks like Tailwind, and I found some similarities. This made me realize the importance of organizing CSS to work more efficiently.
+
+Also, the instructions for the assignments were mostly in text, which led to some misunderstandings. Having references like websites or images might have prevented these misunderstandings.
 ## 
