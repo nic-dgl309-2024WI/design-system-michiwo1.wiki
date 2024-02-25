@@ -108,6 +108,18 @@ Before
 After  
 <img width="220" alt="Screenshot 2024-02-25 at 10 15 23" src="https://github.com/nic-dgl309-2024WI/design-system-michiwo1/assets/54099086/acdebaf7-d2cd-4c3a-84a7-2d160f54d4bd">
 
+#### The links do not go to the proper pages.
+Before  
+````
+<li>01 Colors</li>
+<li>02 Typography</li>
+````
+↓  
+After  
+````
+<li><a href="colors.html" class="u-link--none-underline is-active-page">01 Colors</a></li>
+<li><a href="typography.html" class="u-link--none-underline">02 Typography</a></li>  
+````
 
 
 ## Reflection
