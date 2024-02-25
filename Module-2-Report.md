@@ -62,6 +62,14 @@
 - The hover state **does not meet** accessibility requirements.
 - The links **do not go** to the proper pages.
 
+### Template page - Mobile
+- Hover states are not implemented.
+
+### Colours page
+- The Colour link is not active on this page.
+- There are not multiple class names for colours that have both a text and background use.
+- Correct colour combinations are not identified.
+
 ## Revisions
 ## Reflection
 ## 
