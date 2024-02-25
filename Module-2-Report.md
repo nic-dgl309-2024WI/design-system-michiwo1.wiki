@@ -85,7 +85,15 @@
 
 ## Revisions
 ### Template page
-The top navbar is not laid out** as required.
+- The top navbar is not laid out as required.  
+
+Before
+<img width="1440" alt="Screenshot 2024-02-25 at 10 00 10" src="https://github.com/nic-dgl309-2024WI/design-system-michiwo1/assets/54099086/c158cc49-a5fa-48df-b17c-c723f3bab2a9">
+↓
+After
+
+
+
 
 ## Reflection
 I have experience in front-end development, but I hadn't thought much about Typography and Colour. This was a great learning opportunity for me. I usually think designers handle these areas, but now I see that front-end engineers should also know this to improve their work. Learning the BEM method for CSS was really helpful. I've used CSS frameworks like Tailwind, and I found some similarities. This made me realize the importance of organizing CSS to work more efficiently.
