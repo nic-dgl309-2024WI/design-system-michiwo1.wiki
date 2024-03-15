@@ -1,7 +1,6 @@
 # Report and project revisions
 ## Tasks
 ### Spacing and layout
-
 - Adjusted `line-height` to `1.5rem` in `styles.css` and implemented BEM naming across all classes.
 - Created spacing and layout utility classes using REM units and the `l-` namespace for margins, padding, flex, and grid layouts.
 - Developed container classes for responsive design, coded with a mobile-first approach, including media queries for desktop.
@@ -22,5 +21,23 @@
 - Overall Design Care: Made sure everything was clear and organized, with good content placement and the right choice of features for the content. Both mobile and desktop designs are made to work well on different devices, with detailed sketches to show how things look.
 
 ## Feedback
+### Spacing and layout
+- About Me page
+  - Add a sidebar
+  - Make the images a bit smaller
+  - Make paragraphs a bit smaller (so they don't exceed the size of the images)
+- Colours page
+  - Add color samples
+  - Center the content area
+  - Add vertical spacing
+- Typography page
+  - Align text to the left
+  - Center the content
+- Spacing and Containers page
+  - Center the content
+  - Add vertical spacing
+
+### Wireframes
+- 
 ## Revisions
 ## Reflection
