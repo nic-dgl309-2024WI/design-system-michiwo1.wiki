@@ -10,6 +10,11 @@
 - Committed regularly to Git with clear, task-based messages that adhere to best practices.
 
 ### Wireframes
+- Sketch Detailed Wireframes: Create clear, detailed sketches for both mobile and desktop versions, focusing on a user-friendly layout. Mobile designs should prioritize vertical navigation with a simplified navbar, while desktop designs can utilize horizontal space for additional content.
+- Incorporate Essential Components: Ensure the homepage includes a variety of elements such as navbars, buttons, a hero section with CTAs, and other components like carousels and forms, choosing those that best fit the content and user interaction goals.
+- Focus on User Engagement: Arrange content and components strategically across both wireframes to facilitate easy navigation and engagement, with special attention to clarity, organization, and responsiveness to various devices.
+- Provide Detail and Clarity: Include actual copy for headings and CTAs, detail the content of images, and accurately depict the style of components and layout, ensuring wireframes are both legible and representative of the final design vision.
+
 ## Feedback
 ## Revisions
 ## Reflection
