@@ -47,3 +47,4 @@
 
 ## Revisions
 ## Reflection
+As for Spacing and layout, I found it difficult to handle space. It was sometimes too wide or too narrow in some places. As for Wireframes, it was my first time drawing Wireframes on paper, so I had a lot to learn. I had drawn Wireframes before using Figma, but it seemed faster to draw them on paper. However, I found it difficult to express vertical space issues and rounded shapes. Also, I would have preferred to use a tool like Figma to create Wireframes with my team on the web because it allows for sharing, commenting, etc.
