@@ -10,10 +10,16 @@
 - Committed regularly to Git with clear, task-based messages that adhere to best practices.
 
 ### Wireframes
-- Sketch Detailed Wireframes: Create clear, detailed sketches for both mobile and desktop versions, focusing on a user-friendly layout. Mobile designs should prioritize vertical navigation with a simplified navbar, while desktop designs can utilize horizontal space for additional content.
-- Incorporate Essential Components: Ensure the homepage includes a variety of elements such as navbars, buttons, a hero section with CTAs, and other components like carousels and forms, choosing those that best fit the content and user interaction goals.
-- Focus on User Engagement: Arrange content and components strategically across both wireframes to facilitate easy navigation and engagement, with special attention to clarity, organization, and responsiveness to various devices.
-- Provide Detail and Clarity: Include actual copy for headings and CTAs, detail the content of images, and accurately depict the style of components and layout, ensuring wireframes are both legible and representative of the final design vision.
+- Drew Wireframes: Made pencil sketches for both mobile and desktop, focusing on easy-to-use designs.
+- Homepage Elements:
+   - Added a navbar with links.
+   - Designed a hero section with a clear call-to-action (CTA).
+   - Included sections for different pages and extra content like testimonials and sign-ups.
+   - Added a footer with important links.
+- Key Components: Made sure both versions had essential features like navbars, buttons, CTAs, carousels, forms, and more. Added extra components like modals and tooltips, ensuring everything works well without needing a database.
+- Mobile Design: Kept the mobile design simple and clean with a friendly navbar. Chose features like accordions for easy use on small screens, focusing on clear CTAs.
+- Desktop Design: Made the desktop layout use space well, adding more content and features. Included all text and images needed, with detailed drawings showing how everything looks.
+- Overall Design Care: Made sure everything was clear and organized, with good content placement and the right choice of features for the content. Both mobile and desktop designs are made to work well on different devices, with detailed sketches to show how things look.
 
 ## Feedback
 ## Revisions
