@@ -42,6 +42,7 @@
 - Remove unnecessary links in the navigation bar
 - The HOME link in the navigation bar is not needed
 - Change the video in the hero section to an image
+- No title on contact form
 - Rearrange sections
     - Move the carousel section towards the top
     - Move the contact form section to the bottom
