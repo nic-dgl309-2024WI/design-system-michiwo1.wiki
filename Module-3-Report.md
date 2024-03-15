@@ -26,6 +26,7 @@
   - Add a sidebar
   - Make the images a bit smaller
   - Make paragraphs a bit smaller (so they don't exceed the size of the images)
+  - Make Lists left-aligned and equally distributed across the container.
 - Colours page
   - Add color samples
   - Center the content area
