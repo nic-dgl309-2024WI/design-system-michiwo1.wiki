@@ -28,7 +28,7 @@
   - Make paragraphs a bit smaller (so they don't exceed the size of the images)
   - Make Lists left-aligned and equally distributed across the container
 - Colours page
-  - Add color samples
+  - Add color swatches
   - Center the content area
   - Add vertical spacing
 - Typography page
@@ -87,6 +87,21 @@ Before
 After　　
 <img width="1440" alt="Screenshot 2024-03-15 at 15 58 14" src="https://github.com/nic-dgl309-2024WI/design-system-michiwo1/assets/54099086/5a308a1d-85f3-4f3a-9589-89db9939a2eb">
 
+#### Colours page
+- Add color swatches
+
+Before 
+<img width="1440" alt="Screenshot 2024-03-15 at 15 24 59" src="https://github.com/nic-dgl309-2024WI/design-system-michiwo1/assets/54099086/523ed9c2-90d5-46ec-8e0f-d4ba47f3cd10">
+
+↓
+After　　
+<img width="1440" alt="Screenshot 2024-03-15 at 20 07 55" src="https://github.com/nic-dgl309-2024WI/design-system-michiwo1/assets/54099086/2d851863-da72-474d-8426-e62db8e7bb49">
+
+
+
+
+- Center the content area
+- Add vertical spacing
 
 
 ## Reflection
