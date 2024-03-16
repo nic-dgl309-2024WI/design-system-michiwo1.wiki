@@ -78,7 +78,16 @@ Before
 After　　
 <img width="1440" alt="Screenshot 2024-03-15 at 15 58 01" src="https://github.com/nic-dgl309-2024WI/design-system-michiwo1/assets/54099086/8de732d3-e807-478f-a660-2e1f763596be">
 
+- Make Lists left-aligned and equally distributed across the container  
 
-  - Make Lists left-aligned and equally distributed across the container
+Before 
+<img width="1440" alt="Screenshot 2024-03-15 at 15 21 34" src="https://github.com/nic-dgl309-2024WI/design-system-michiwo1/assets/54099086/f8cfb812-8427-430a-ba4d-c769dca5c939">
+
+↓
+After　　
+<img width="1440" alt="Screenshot 2024-03-15 at 15 58 14" src="https://github.com/nic-dgl309-2024WI/design-system-michiwo1/assets/54099086/5a308a1d-85f3-4f3a-9589-89db9939a2eb">
+
+
+
 ## Reflection
 As for Spacing and layout, I found it difficult to handle space. It was sometimes too wide or too narrow in some places. As for Wireframes, it was my first time drawing Wireframes on paper, so I had a lot to learn. I had drawn Wireframes before using Figma, but it seemed faster to draw them on paper. However, I found it difficult to express vertical space issues and rounded shapes. Also, I would have preferred to use a tool like Figma to create Wireframes with my team on the web because it allows for sharing, commenting, etc.
