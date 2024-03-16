@@ -26,7 +26,7 @@
   - Add a sidebar
   - Make the images a bit smaller
   - Make paragraphs a bit smaller (so they don't exceed the size of the images)
-  - Make Lists left-aligned and equally distributed across the container.
+  - Make Lists left-aligned and equally distributed across the container
 - Colours page
   - Add color samples
   - Center the content area
@@ -48,5 +48,19 @@
     - Move the contact form section to the bottom
 
 ## Revisions
+### Spacing and layout
+#### About Me page
+- Add a sidebar  
+
+Before
+<img width="1440" alt="Screenshot 2024-03-15 at 15 18 03" src="https://github.com/nic-dgl309-2024WI/design-system-michiwo1/assets/54099086/f053b9a9-dc4b-4fd2-acdb-b44f113a96e2">
+↓
+
+After
+<img width="1440" alt="Screenshot 2024-03-15 at 15 56 22" src="https://github.com/nic-dgl309-2024WI/design-system-michiwo1/assets/54099086/c5c9d79e-86e7-497b-b0ff-0f5d7ff2c892">
+
+  - Make the images a bit smaller
+  - Make paragraphs a bit smaller (so they don't exceed the size of the images)
+  - Make Lists left-aligned and equally distributed across the container
 ## Reflection
 As for Spacing and layout, I found it difficult to handle space. It was sometimes too wide or too narrow in some places. As for Wireframes, it was my first time drawing Wireframes on paper, so I had a lot to learn. I had drawn Wireframes before using Figma, but it seemed faster to draw them on paper. However, I found it difficult to express vertical space issues and rounded shapes. Also, I would have preferred to use a tool like Figma to create Wireframes with my team on the web because it allows for sharing, commenting, etc.
