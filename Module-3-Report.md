@@ -97,11 +97,15 @@ Before
 After　　
 <img width="1440" alt="Screenshot 2024-03-15 at 20 07 55" src="https://github.com/nic-dgl309-2024WI/design-system-michiwo1/assets/54099086/2d851863-da72-474d-8426-e62db8e7bb49">
 
-
-
-
-- Center the content area
+- Center the content area 
 - Add vertical spacing
+ 
+Before 
+<img width="1440" alt="Screenshot 2024-03-15 at 15 25 28" src="https://github.com/nic-dgl309-2024WI/design-system-michiwo1/assets/54099086/cb94acf6-de0c-421c-9dcb-53fabb79a72d">
+
+↓
+After　　
+<img width="1440" alt="Screenshot 2024-03-15 at 20 08 22" src="https://github.com/nic-dgl309-2024WI/design-system-michiwo1/assets/54099086/5e857d21-09ce-48c2-95a6-dff7c42e179e">
 
 
 ## Reflection
