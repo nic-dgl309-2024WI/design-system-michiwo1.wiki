@@ -107,6 +107,18 @@ Before
 After　　
 <img width="1440" alt="Screenshot 2024-03-15 at 20 08 22" src="https://github.com/nic-dgl309-2024WI/design-system-michiwo1/assets/54099086/5e857d21-09ce-48c2-95a6-dff7c42e179e">
 
+#### Typography page
+- Align text to the left
+- Center the content
+
+Before 
+<img width="1440" alt="Screenshot 2024-03-15 at 15 25 56" src="https://github.com/nic-dgl309-2024WI/design-system-michiwo1/assets/54099086/69e4a766-eac3-4e9c-9ff1-94bc03ebbb03">
+
+↓
+After　　
+<img width="1440" alt="Screenshot 2024-03-15 at 20 07 05" src="https://github.com/nic-dgl309-2024WI/design-system-michiwo1/assets/54099086/ed0561fc-03c4-41c7-8930-7330075e31f1">
+
+
 
 ## Reflection
 As for Spacing and layout, I found it difficult to handle space. It was sometimes too wide or too narrow in some places. As for Wireframes, it was my first time drawing Wireframes on paper, so I had a lot to learn. I had drawn Wireframes before using Figma, but it seemed faster to draw them on paper. However, I found it difficult to express vertical space issues and rounded shapes. Also, I would have preferred to use a tool like Figma to create Wireframes with my team on the web because it allows for sharing, commenting, etc.
