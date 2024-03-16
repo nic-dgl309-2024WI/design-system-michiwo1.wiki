@@ -118,6 +118,16 @@ Before
 After　　
 <img width="1440" alt="Screenshot 2024-03-15 at 20 07 05" src="https://github.com/nic-dgl309-2024WI/design-system-michiwo1/assets/54099086/ed0561fc-03c4-41c7-8930-7330075e31f1">
 
+#### Spacing and Containers page
+- Center the content
+- Add vertical spacing
+
+Before 
+<img width="1440" alt="Screenshot 2024-03-15 at 15 28 52" src="https://github.com/nic-dgl309-2024WI/design-system-michiwo1/assets/54099086/91c1445a-70fd-46af-93d4-247c26fa8f89">
+
+↓
+After　　
+<img width="1440" alt="Screenshot 2024-03-15 at 20 20 30" src="https://github.com/nic-dgl309-2024WI/design-system-michiwo1/assets/54099086/2fcca33f-037e-4771-9b75-32e44292a45b">
 
 
 ## Reflection
