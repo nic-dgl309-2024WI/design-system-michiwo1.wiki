@@ -59,7 +59,18 @@ Before
 After
 <img width="1440" alt="Screenshot 2024-03-15 at 15 56 22" src="https://github.com/nic-dgl309-2024WI/design-system-michiwo1/assets/54099086/c5c9d79e-86e7-497b-b0ff-0f5d7ff2c892">
 
-  - Make the images a bit smaller
+- Make the images a bit smaller  
+
+Before  
+<img width="1440" alt="Screenshot 2024-03-15 at 15 18 39" src="https://github.com/nic-dgl309-2024WI/design-system-michiwo1/assets/54099086/55c8699e-75b4-4941-9fa0-13dc97700864">
+
+↓
+After　　
+<img width="1440" alt="Screenshot 2024-03-15 at 15 57 40" src="https://github.com/nic-dgl309-2024WI/design-system-michiwo1/assets/54099086/d901b773-bf2c-4482-8adc-875dfb8fd30d">
+
+
+
+
   - Make paragraphs a bit smaller (so they don't exceed the size of the images)
   - Make Lists left-aligned and equally distributed across the container
 ## Reflection
