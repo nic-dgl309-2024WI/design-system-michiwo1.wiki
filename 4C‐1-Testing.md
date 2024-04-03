@@ -19,5 +19,12 @@
 
 
 ## Performance testing
-### Accessibility testing
+![performance-test](https://github.com/nic-dgl309-2024WI/design-system-michiwo1/assets/54099086/231a52cd-ba9a-4106-b758-fa83c700820b)
 
+
+### Accessibility testing
+#### Before
+<img width="1440" alt="test-before" src="https://github.com/nic-dgl309-2024WI/design-system-michiwo1/assets/54099086/609497dd-6a77-4d43-9348-7c47cddeb390">
+
+#### After
+<img width="1440" alt="test-after" src="https://github.com/nic-dgl309-2024WI/design-system-michiwo1/assets/54099086/e30541d1-0952-43d4-98cd-e34e0f70dc9a">
