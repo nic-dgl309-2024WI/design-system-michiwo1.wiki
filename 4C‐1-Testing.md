@@ -10,6 +10,14 @@
 - There were parts where the images were too large. Regarding the size of the images, it's a good idea to create a class for image sizes and apply it accordingly. I also think that by setting the size of the images systematically, they can be standardized.
 
 ## HTML and CSS code validation
+### HTML
+#### Before
+<img width="1440" alt="html-before" src="https://github.com/nic-dgl309-2024WI/design-system-michiwo1/assets/54099086/b31bb631-5aa3-47c3-a96e-2b79695caae5">
+
+#### After
+<img width="1440" alt="html-after" src="https://github.com/nic-dgl309-2024WI/design-system-michiwo1/assets/54099086/612051cb-e83b-402c-9641-15cc6e51f7d9">
+
+
 ## Performance testing
 ### Accessibility testing
 
