@@ -66,6 +66,14 @@
    - Ensure you attend both presentation days as required.
 
 ## Feedback
+- Add images 
+- Increase logo size
+- Write meaningful CTAs
+- Make pagination functional
+- Limit column widths 
+- Add placeholder text on form - examples
+- Design system - add HTML code 
+
 ## Revisions
 ## Reflection
 ## Bonus Revisions
