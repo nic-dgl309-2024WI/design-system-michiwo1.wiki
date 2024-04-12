@@ -1,5 +1,70 @@
 # Report and project revisions
 ## Tasks
+### Outback Nursery Setup
+1. **Rename Pages**:
+   - Change your current `index.html` to `design-system.html`.
+   - Create a new `index.html` for the Outback Nursery home page.
+   - Create a `coming-soon.html` page to serve as a placeholder for all navigation links.
+
+2. **Page Setup for `coming-soon.html`**:
+   - Add a header that states "Coming Soon".
+   - Include a navbar consistent with the rest of the site.
+
+3. **Style Linking**:
+   - Ensure all new pages use the `styles.css` stylesheet exclusively, not the `design-system.css`.
+   - Organize your design system files into a separate folder if desired for better management.
+
+### Outback Nursery Home Page Coding
+1. **Responsive Design**:
+   - Code the Outback Nursery home page according to your revised wireframes, starting with a mobile-first approach.
+   - Incorporate media queries for desktop adaptation at the end of your CSS.
+
+2. **CSS and HTML Standards**:
+   - Use BEM naming conventions for all CSS selectors, except for `:root` and `body`.
+   - Utilize namespaces for all selectors in your CSS, with the same exceptions.
+   - Comment thoroughly in both CSS and HTML to explain sections and styles.
+
+3. **JavaScript Integration**:
+   - Create a `main.js` file for any JavaScript functionality required.
+   - Ensure that you do not use external JS components or libraries.
+
+4. **Image Optimization**:
+   - Optimize all images to ensure they are no larger than 1MB.
+   - Use tools like Squoosh.app or Photoshop to maintain image quality without distortion.
+
+5. **Icon Usage**:
+   - Identify necessary icons on Envato Elements and communicate via Slack for downloading permissions.
+
+### Design System Website
+1. **Content Structuring**:
+   - For each component in the design system (e.g., card, accordion, navbar), provide an example and the corresponding HTML code formatted in BEM and namespaced.
+   - Ensure all pages reflect consistent styling, spacing, and organization.
+
+2. **Omitted Pages**:
+   - Exclude pages for Logo, Feedback, and Slats from the sidebar navigation.
+
+3. **Page Linking**:
+   - Connect the "Demo Site" link directly to the new `index.html`.
+
+### Testing and Quality Assurance
+1. **Quality Assurance Audit**:
+   - Conduct checks on navigation, functionality, content, images, and brand consistency.
+   - Use recommended tools for link, HTML, and CSS validation.
+
+2. **Performance and Accessibility Testing**:
+   - Evaluate page load speed, mobile responsiveness, browser compatibility, and accessibility.
+   - Use tools like Lighthouse, Pingdom, PageSpeed Insights, and WAVE.
+   - Document 'before' and 'after' states, noting any improvements made.
+
+3. **Documentation and Submission**:
+   - Create a page on your project Wiki titled "4C-1 Testing" to document your findings and fixes.
+   - Submit your GitHub repository URL via BrightSpace and update your cPanel link.
+
+### Presentation Preparation
+1. **Prepare a 10-Minute Presentation**:
+   - Walk through your Outback Nursery home page and your Design System website during class.
+   - Ensure you attend both presentation days as required.
+
 ## Feedback
 ## Revisions
 ## Reflection
