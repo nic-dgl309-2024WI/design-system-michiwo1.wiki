@@ -74,6 +74,6 @@
 - Add placeholder text on form - examples
 - Design system - add HTML code 
 
-## Revisions
-## Reflection
 ## Bonus Revisions
+
+## Reflection
