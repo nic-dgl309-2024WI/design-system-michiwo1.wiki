@@ -74,6 +74,19 @@
 - Add placeholder text on form - examples
 - Design system - add HTML code 
 
-## Bonus Revisions
+## Revisions
+- Add images
+
+Before 
+![Screenshot 2024-04-12 at 17 20 47](https://github.com/nic-dgl309-2024WI/design-system-michiwo1/assets/54099086/4bf008ef-43e1-404b-9eac-d1320da45929)
+
+↓
+
+After
+<img width="1440" alt="Screenshot 2024-04-14 at 16 54 55" src="https://github.com/nic-dgl309-2024WI/design-system-michiwo1/assets/54099086/451b62a2-bcf5-4080-b68c-84824fe0d75a">
+
+
 
 ## Reflection
+
+## Bonus Revisions
