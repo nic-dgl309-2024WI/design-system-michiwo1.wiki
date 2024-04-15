@@ -96,7 +96,18 @@ Before
 After
 <img width="1440" alt="Screenshot 2024-04-14 at 17 02 31" src="https://github.com/nic-dgl309-2024WI/design-system-michiwo1/assets/54099086/d67d61c4-67c6-4fe7-b4d0-78da4e287544">
 
+### Write meaningful CTAs
 
+Before
+
+![Screenshot 2024-04-12 at 17 28 05](https://github.com/nic-dgl309-2024WI/design-system-michiwo1/assets/54099086/82f390db-6683-41bd-adb5-4d3ba9a2cb16)
+
+
+↓
+
+After
+
+<img width="227" alt="Screenshot 2024-04-14 at 17 04 55" src="https://github.com/nic-dgl309-2024WI/design-system-michiwo1/assets/54099086/6678b91d-a49f-4e76-822b-729a6cf78d55">
 
 
 ## Reflection
