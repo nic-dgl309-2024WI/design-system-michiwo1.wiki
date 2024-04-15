@@ -130,3 +130,22 @@ After
 Since I wasn't very good at design, it was a very good experience for me. One big regret was my misunderstanding about placeholder images. It required many features, and implementing them was challenging, and it also required a lot of knowledge in JavaScript. As for BEM, I ended up quite confused. I was confused whether I should use many small components or create as few components as possible. I should have set clear design rules for myself from the beginning.
 
 ## Bonus Revisions
+1. To improve usability, I have implemented a hover feature on all product images.  
+
+https://github.com/nic-dgl309-2024WI/design-system-michiwo1/assets/54099086/6bf93c92-df58-4bac-acb3-da72a1835582
+
+
+
+2. I made it possible to copy code snippets with just one click.
+
+https://github.com/nic-dgl309-2024WI/design-system-michiwo1/assets/54099086/ab308efd-172b-4b3e-a858-c98664d60d9f
+
+
+
+
+
+
+
+
+
+
