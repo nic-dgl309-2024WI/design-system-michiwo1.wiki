@@ -75,7 +75,7 @@
 - Design system - add HTML code 
 
 ## Revisions
-- Add images
+### Add images
 
 Before 
 ![Screenshot 2024-04-12 at 17 20 47](https://github.com/nic-dgl309-2024WI/design-system-michiwo1/assets/54099086/4bf008ef-43e1-404b-9eac-d1320da45929)
@@ -84,6 +84,18 @@ Before
 
 After
 <img width="1440" alt="Screenshot 2024-04-14 at 16 54 55" src="https://github.com/nic-dgl309-2024WI/design-system-michiwo1/assets/54099086/451b62a2-bcf5-4080-b68c-84824fe0d75a">
+
+### Increase logo size
+
+Before
+![Screenshot 2024-04-12 at 17 27 24](https://github.com/nic-dgl309-2024WI/design-system-michiwo1/assets/54099086/1e507575-86f5-4e2c-bcd9-d961b0c766f5)
+
+
+↓
+
+After
+<img width="1440" alt="Screenshot 2024-04-14 at 17 02 31" src="https://github.com/nic-dgl309-2024WI/design-system-michiwo1/assets/54099086/d67d61c4-67c6-4fe7-b4d0-78da4e287544">
+
 
 
 
