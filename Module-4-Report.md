@@ -109,6 +109,13 @@ After
 
 <img width="227" alt="Screenshot 2024-04-14 at 17 04 55" src="https://github.com/nic-dgl309-2024WI/design-system-michiwo1/assets/54099086/6678b91d-a49f-4e76-822b-729a6cf78d55">
 
+### Make pagination functional
+
+https://github.com/nic-dgl309-2024WI/design-system-michiwo1/assets/54099086/e6966e8e-df26-4216-9856-93a7e0ef7b45
+
+
+
+
 
 ## Reflection
 
