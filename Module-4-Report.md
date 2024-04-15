@@ -126,10 +126,7 @@ After
 ### Design system - add HTML code
 <img width="1440" alt="Screenshot 2024-04-14 at 17 25 31" src="https://github.com/nic-dgl309-2024WI/design-system-michiwo1/assets/54099086/557881c0-d953-4e8f-b15f-04ba436a4edc">
 
-
-
-
-
 ## Reflection
+Since I wasn't very good at design, it was a very good experience for me. One big regret was my misunderstanding about placeholder images. It required many features, and implementing them was challenging, and it also required a lot of knowledge in JavaScript. As for BEM, I ended up quite confused. I was confused whether I should use many small components or create as few components as possible. I should have set clear design rules for myself from the beginning.
 
 ## Bonus Revisions
