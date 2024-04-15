@@ -113,6 +113,17 @@ After
 
 https://github.com/nic-dgl309-2024WI/design-system-michiwo1/assets/54099086/e6966e8e-df26-4216-9856-93a7e0ef7b45
 
+### Add placeholder text on form - examples
+Before  
+![Screenshot 2024-04-12 at 17 29 05](https://github.com/nic-dgl309-2024WI/design-system-michiwo1/assets/54099086/a4c580f0-3099-4519-9aa8-f38f2578d68e)
+
+
+↓
+
+After  
+<img width="483" alt="Screenshot 2024-04-14 at 17 23 19" src="https://github.com/nic-dgl309-2024WI/design-system-michiwo1/assets/54099086/13020440-aa85-4086-9ec9-c1aaecc8c06e">
+
+
 
 
 
